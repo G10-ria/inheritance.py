@@ -1,0 +1,38 @@
+#simple inheritance
+class A:
+    pass 
+class B(A):
+    pass 
+
+#multilevel inheritance
+class A:
+    pass 
+class B(A):
+    pass
+
+#multiple inheritance
+class A:
+    pass 
+class B:
+    pass 
+class C(A,B):
+    pass 
+
+#hierarhical inheritance
+class A:
+    pass 
+class B(A):
+    pass
+class C(A):
+    pass 
+
+#hyrid
+class A:
+    pass
+class B(A):
+    pass
+class C(A):
+    pass
+class D(B,C):
+    pass 
+
